@@ -35,6 +35,8 @@ Raw Olist tables contain mixed granularities (multiple split payments, multiple 
 
 ![Tableau Prep Full ETL Flow](02_prep_flow/prep_01_full_flow.png)
 
+{Above Snapshot is Ai genrated for orignal  Snapsot visit 02_prep_flow}
+
 ---
 
 ## Interactive Dashboards
@@ -73,6 +75,11 @@ Olist_Tableau_Project/
 │   ├── Delivery Logistics.png
 │   └── Product Customer.png
 └── README.md
+
+
+
+
+
 
 Tech Stack & Skills Demonstrated
 Tableau Prep Builder: Multi-table Left Joins, Pre-Aggregation, Branching, Calculated Fields (DATEDIFF, IFNULL, REPLACE), Data Roles, Row-Count Auditing.
