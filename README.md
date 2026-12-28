@@ -33,8 +33,7 @@ Raw Olist tables contain mixed granularities (multiple split payments, multiple 
 3. **Cleaning & Feature Engineering:** Translated Portuguese product categories to English Titlecase (`IFNULL(REPLACE(...))`), standardized city names & geographic roles, and engineered `Delivery Days`, `Delivery Delay Days`, and `Delivery Status`.
 4. **Dual Clean CSV Outputs:** Exported `olist_orders_master.csv` (99,441 rows, 24 fields) and `olist_order_items_clean.csv` (112,650 rows), connected in Tableau Desktop via a **Logical Layer Relationship** (`order_id = order_id`).
 
-![Tableau Prep ETL Flow](02_prep_flow/prep_01_full_flow.png)
-{Above ss is ai genrated , visit 20_perp_flow for orignal ss}
+
 
 ---
 
@@ -50,7 +49,7 @@ Raw Olist tables contain mixed granularities (multiple split payments, multiple 
 
 ### 3. Product Category, Freight & Customer Retention Deep-Dive
 *Dynamic Top N Categories Bar Chart (Parameter + Set), Avg. Price vs. Freight Cost Scatter Plot (`IN/OUT` Set + Quadrant Averages), and Repeat vs. One-Time Customer Retention (`FIXED` LOD).*
-![Product & Customer Dashboard](03_tableau_workbook/Product%20%26%20Customer.png)
+
 
 ---
 
