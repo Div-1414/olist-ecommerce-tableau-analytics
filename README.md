@@ -34,6 +34,7 @@ Raw Olist tables contain mixed granularities (multiple split payments, multiple 
 4. **Dual Clean CSV Outputs:** Exported `olist_orders_master.csv` (99,441 rows, 24 fields) and `olist_order_items_clean.csv` (112,650 rows), connected in Tableau Desktop via a **Logical Layer Relationship** (`order_id = order_id`).
 
 ![Tableau Prep ETL Flow](02_prep_flow/prep_01_full_flow.png)
+{Above ss is ai genrated , visit 20_perp_flow for orignal ss}
 
 ---
 
