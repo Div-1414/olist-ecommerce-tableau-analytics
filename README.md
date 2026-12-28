@@ -76,12 +76,13 @@ Olist_Tableau_Project/
 │   └── Product Customer.png
 └── README.md
 
+---
 
 
 
+## Tech Stack & Skills Demonstrated
+===================================================================================
 
-
-Tech Stack & Skills Demonstrated
 Tableau Prep Builder: Multi-table Left Joins, Pre-Aggregation, Branching, Calculated Fields (DATEDIFF, IFNULL, REPLACE), Data Roles, Row-Count Auditing.
 
 Tableau Desktop: Logical Layer Relationships, FIXED LOD Expressions, Parameters, Dynamic IN/OUT Sets, Quick Table Calculations (% of Total), Dual-Axis Charts, Choropleth Maps, Box & Whisker Plots, Dashboard Filter Actions, and 4-Point Storytelling.
